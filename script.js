@@ -56,5 +56,6 @@
     window.addEventListener('resize', function () { measure(); check(); }, false);
     window.addEventListener('load', measure, false);
   }
+  d.addEventListener('touchstart', function () {}, { passive: true });
   window.__ok = 1;
 })();

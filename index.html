@@ -25,7 +25,7 @@
     <svg viewBox="0 0 400 400" role="img" aria-label="Café 79 logo">
       <circle cx="200" cy="200" r="195" fill="#3a1c11" stroke="#c79a3b" stroke-width="7"/>
       <circle cx="200" cy="200" r="182" fill="none" stroke="#c79a3b" stroke-width="1.5" opacity=".7"/>
-      <text x="200" y="232" text-anchor="middle" font-family="Playball,cursive" font-size="104" fill="#fbf0c9">Café 79</text>
+      <text x="200" y="221" text-anchor="middle" font-family="Playball,cursive" font-size="74" fill="#fbf0c9">Café 79</text>
     </svg>
     <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
       <defs><path id="ring" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/></defs>
@@ -60,26 +60,51 @@
   <h2 class="script big">Say hello</h2>
   <p>Contact us for orders, bookings or a good coffee recommendation.</p>
   <div class="grid">
-    <a class="tile" href="https://www.instagram.com/cafe79_raimens/" target="_blank" rel="noopener noreferrer">
-      <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>
-      <span class="k">Instagram</span><span class="v">@cafe79_raimens</span>
+    <a class="tile tile-ig" href="https://www.instagram.com/cafe79_raimens/" target="_blank" rel="noopener noreferrer">
+      <span class="badge-ico" aria-hidden="true">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="#fff" stroke="none"/></svg>
+      </span>
+      <span class="k">Instagram</span>
+      <span class="v">@cafe79_raimens</span>
+      <span class="go">Follow us <span class="arr" aria-hidden="true">↗</span></span>
     </a>
-    <a class="tile" href="https://wa.me/919589797029" target="_blank" rel="noopener noreferrer">
-      <svg class="ico" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c.3 2.7 3.3 5.7 6 6l1.4-1.4-2.2-1.2-1 .8c-.8-.3-2-1.4-2.3-2.3l.8-1-1.2-2.2z"/></svg>
-      <span class="k">WhatsApp</span><span class="v">95897 97029</span>
+    <a class="tile tile-wa" href="https://wa.me/919589797029" target="_blank" rel="noopener noreferrer">
+      <span class="badge-ico" aria-hidden="true">
+        <span class="dot"></span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c.3 2.7 3.3 5.7 6 6l1.4-1.4-2.2-1.2-1 .8c-.8-.3-2-1.4-2.3-2.3l.8-1-1.2-2.2z"/></svg>
+      </span>
+      <span class="k">WhatsApp</span>
+      <span class="v">95897 97029</span>
+      <span class="go">Chat now <span class="arr" aria-hidden="true">↗</span></span>
     </a>
-    <a class="tile" href="tel:+919589797029">
-      <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-      <span class="k">Call us</span><span class="v">Tap to ring</span>
+    <a class="tile tile-call" href="tel:+919589797029">
+      <span class="badge-ico" aria-hidden="true">
+        <span class="ring-pulse"></span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      </span>
+      <span class="k">Call us</span>
+      <span class="v">Tap to ring</span>
+      <span class="go">Call now <span class="arr" aria-hidden="true">↗</span></span>
     </a>
-    <a class="tile" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe%2079&amp;query_place_id=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer">
-      <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
-      <span class="k">Visit us</span><span class="v">Khajri Chowk, Chhindwara</span>
+    <a class="tile tile-map" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe%2079&amp;query_place_id=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer">
+      <span class="badge-ico" aria-hidden="true">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      </span>
+      <span class="k">Visit us</span>
+      <span class="v">Khajri Chowk, Chhindwara</span>
+      <span class="go">Directions <span class="arr" aria-hidden="true">↗</span></span>
     </a>
   </div>
 </div>
 
-<footer>Brewed with love at Raimen’s Café 79, Khajri Chowk, Chhindwara.<br>No sign-ups and no tracking.</footer>
+<footer>
+  <p>Brewed with love at Raimen’s Café 79, Khajri Chowk, Chhindwara.<br>No sign-ups and no tracking.</p>
+  <div class="promo">
+    <span class="promo-q">Want this for your shop?</span>
+    <span class="promo-c">Contact: <a class="promo-tel" href="tel:+919424636769">+91-94246 36769</a> and <a class="promo-tel" href="tel:+917067740204">+91-70677 40204</a></span>
+  </div>
+  <p class="credit">Designed by Lakshya and Pushkar</p>
+</footer>
 <a class="dock" id="dock" href="https://search.google.com/local/writereview?placeid=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer"><b>★</b> Review us on Google</a>
 
 <script src="script.js" defer></script>
