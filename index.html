@@ -2,222 +2,86 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#3a1c11">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
-<meta property="og:title" content="Café 79 – Review us on Google">
-<meta property="og:description" content="Loved your visit to Raimen’s Café 79? Leave a Google review and find us on Instagram and WhatsApp.">
-<meta property="og:type" content="website">
 <title>Café 79 – Review us on Google</title>
-<meta name="description" content="Loved your visit to Raimen’s Café 79? Leave a Google review, find us, and play coffee games.">
+<meta name="description" content="Loved your visit to Raimen’s Café 79? Leave a Google review and find us on Instagram and WhatsApp.">
+<meta property="og:title" content="Café 79 – Review us on Google">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Playball&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#fbf0c9;--ink:#3a1c11;--card:#fff7d9;--gold:#c79a3b;--gold2:#9a6f12;--mut:#6f503c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c0d07;--ink:#fbf0c9;--card:#2a150c;--gold:#e0b45a;--gold2:#f6d684;--mut:#cdb48d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1c0d07;--ink:#fbf0c9;--card:#2a150c;--gold:#e0b45a;--gold2:#f6d684;--mut:#cdb48d;color-scheme:dark}
-*,*::before,*::after{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{background:radial-gradient(700px 420px at 90% -5%,color-mix(in srgb,var(--gold) 28%,transparent),transparent),var(--bg);color:var(--ink);font:500 1.1rem/1.5 "Cormorant Garamond",Georgia,serif;overflow-x:hidden;min-height:100vh;-webkit-tap-highlight-color:transparent}
-body::before{content:"";position:fixed;inset:0;border:6px solid #3a1c11;box-shadow:inset 0 0 0 2px var(--gold);pointer-events:none;z-index:50}
-button{font:inherit;color:inherit}
-.script{font-family:Playball,"Brush Script MT",cursive;font-weight:400;line-height:1.15}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-section{position:relative;z-index:2;max-width:980px;margin:0 auto;padding:2rem 1rem;text-align:center}
-#beans{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1}
-#beans i{position:absolute;top:-40px;width:var(--s);height:calc(var(--s)*1.45);border-radius:50%/55% 55% 45% 45%;background:radial-gradient(circle at 35% 30%,#8a5236,#4a2415 70%);opacity:.5;animation:fall var(--d) linear var(--dl) infinite}
-#beans i::after{content:"";position:absolute;left:50%;top:10%;bottom:10%;width:2px;background:#fbf0c9;opacity:.7;transform:translateX(-50%) rotate(8deg)}
-#glow{position:fixed;left:0;top:0;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--gold) 30%,transparent),transparent 65%);pointer-events:none;z-index:1;opacity:0;transition:transform .25s ease-out,opacity .4s}
-.fx{position:fixed;pointer-events:none;z-index:60;color:var(--gold);line-height:1}
-
-/* logo */
-.hero{padding-top:2.4rem;padding-bottom:0}
-.badge{position:relative;width:min(44vw,190px);margin:1.6rem auto 0;animation:drop 1.4s cubic-bezier(.3,1.5,.5,1) both,float 6s 1.4s ease-in-out infinite}
-.badge [data-tilt]{cursor:pointer;transition:transform .2s ease-out}
-.badge svg{display:block;width:100%;filter:drop-shadow(0 16px 20px rgba(58,28,17,.45))}
-.spin{transform-origin:200px 200px;transform-box:view-box;animation:rot 26s linear infinite}
-.steam{position:absolute;left:50%;bottom:93%;width:44%;transform:translateX(-50%);overflow:visible;pointer-events:none}
-.steam path{fill:none;stroke:var(--gold);stroke-width:6;stroke-linecap:round;stroke-dasharray:60 100;animation:puff 3.2s ease-in-out infinite}
-.steam path:nth-child(2){animation-delay:.9s}.steam path:nth-child(3){animation-delay:1.8s}
-.sub{color:var(--mut);letter-spacing:.1em;margin-top:.6rem;animation:rise 1s 1s both}
-
-/* review: the hero moment */
-#review{padding-top:1.2rem}
-.card{position:relative;isolation:isolate;border-radius:30px;padding:2.2rem 1.1rem 1.8rem;overflow:hidden;box-shadow:0 30px 60px -28px rgba(58,28,17,.6);animation:rise .9s .8s both}
-.card::before{content:"";position:absolute;inset:-70%;z-index:-2;background:conic-gradient(from 0deg,transparent 0 50%,var(--gold) 78%,#fff3b0 85%,transparent);animation:rot 5s linear infinite}
-.card::after{content:"";position:absolute;inset:3px;border-radius:27px;background:radial-gradient(circle at 50% 0,color-mix(in srgb,var(--gold) 22%,var(--card)),var(--card) 62%);z-index:-1}
-.sticker{position:absolute;top:.6rem;right:.6rem;width:76px;animation:rot 12s linear infinite}
-.g{position:relative;width:76px;height:76px;margin:0 auto 1rem;display:grid;place-items:center;border-radius:50%;border:3px solid var(--gold);animation:float 5s ease-in-out infinite}
-.g::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:2px dashed var(--gold);animation:rot 16s linear infinite reverse}
-.g svg{width:40px}
-h2.script{font-size:clamp(3rem,15vw,5.6rem);padding-bottom:.12em}
-.shine{background:linear-gradient(100deg,var(--ink) 20%,var(--gold2) 45%,var(--ink) 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shim 4s linear infinite}
-.swoosh{display:block;width:min(70%,260px);margin:0 auto;fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-dasharray:320;stroke-dashoffset:320;animation:draw 1.4s 1.8s forwards}
-.lead{max-width:30ch;margin:.7rem auto 0;font-size:1.2rem}
-.stars{display:flex;justify-content:center;gap:.1rem;margin:1.3rem 0 .4rem}
-.star{background:none;border:0;cursor:pointer;padding:.15rem;width:min(17vw,70px);min-height:48px;transition:transform .25s cubic-bezier(.3,2,.5,1)}
-.star:active{transform:scale(1.25)}
-.star:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:12px}
-.star svg{width:100%;overflow:visible}
-.star path{fill:transparent;stroke:var(--gold);stroke-width:1.4;stroke-linejoin:round;transition:fill .25s}
-.star.on path{fill:var(--gold);filter:drop-shadow(0 0 6px var(--gold))}
-.star.on svg{animation:pop .5s calc(var(--i)*70ms) both}
-.stars:not(.touched) .star svg{animation:wave 2.4s calc(var(--i)*.12s) ease-in-out infinite}
-#msg{min-height:2.6em;font-style:italic;color:var(--mut)}
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:52px;padding:.9rem 1.7rem;border:0;border-radius:99px;background:#3a1c11;color:#fbf0c9;text-decoration:none;font:700 1.2rem "Cormorant Garamond",Georgia,serif;cursor:pointer;position:relative;overflow:hidden;transition:translate .2s;animation:pulse 2.4s infinite}
-.cta::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,230,160,.5) 50%,transparent 65%);transform:translateX(-120%);animation:shine 3s infinite}
-.cta:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.cta.big{width:100%;font-size:1.3rem}
-.card.ready .cta.big{transform:scale(1.04);animation-duration:1.2s}
-.dock{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;translate:-50% 180%;padding:.8rem 1.4rem;border-radius:99px;background:#3a1c11;color:#fbf0c9;text-decoration:none;font:700 1.1rem "Cormorant Garamond",Georgia,serif;white-space:nowrap;box-shadow:0 0 0 2px var(--gold),0 14px 30px -10px rgba(0,0,0,.6);transition:translate .5s cubic-bezier(.3,1.6,.5,1)}
-.dock.show{translate:-50% 0}.dock b{color:var(--gold)}
-
-/* ribbon */
-.band{position:relative;z-index:2;transform:rotate(-2deg);margin:1.4rem -3rem;padding:.6rem 0;background:#3a1c11;color:#fbf0c9;border-block:2px solid var(--gold);overflow:hidden;white-space:nowrap;font:italic 600 1.4rem "Cormorant Garamond",Georgia,serif}
-.track{display:inline-block;animation:marq 28s linear infinite}
-.track span{display:inline-block}.track b{color:var(--gold);font-weight:400;margin:0 1.1rem}
-
-/* contact */
-h2.big{font-size:clamp(2.4rem,10vw,3.8rem)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:1.6rem}
-.tile{position:relative;display:flex;flex-direction:column;align-items:center;gap:.3rem;padding:1.3rem .6rem;border-radius:24px;background:var(--card);border:1.5px solid var(--gold);color:var(--ink);text-decoration:none;overflow:hidden;transition:transform .2s ease-out,box-shadow .3s}
-.tile::before{content:"";position:absolute;inset:0;background:radial-gradient(190px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--gold) 38%,transparent),transparent);opacity:0;transition:opacity .3s}
-.tile:hover::before,.tile:active::before,.tile:focus-visible::before{opacity:1}
-.tile:focus-visible{outline:3px solid var(--gold)}
-.tile>*{position:relative}
-.ico{width:46px;height:46px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.tile:hover .ico,.tile:active .ico{animation:wig .6s}
-.k{color:var(--mut);font-size:1rem}.v{font-size:1.2rem;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
-
-footer{position:relative;z-index:2;text-align:center;padding:1.5rem 1.4rem 6rem;color:var(--mut)}
-
-.reveal{opacity:0;transform:translateY(40px) scale(.97);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-@keyframes rot{to{transform:rotate(360deg)}}
-@keyframes drop{from{transform:translateY(-130%) rotate(-40deg) scale(.6);opacity:0}to{transform:none;opacity:1}}
-@keyframes float{50%{transform:translateY(-10px) rotate(1.5deg)}}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@keyframes puff{0%{stroke-dashoffset:100;opacity:0;transform:translateY(10px)}35%{opacity:.9}100%{stroke-dashoffset:0;opacity:0;transform:translateY(-16px)}}
-@keyframes marq{to{transform:translateX(-50%)}}
-@keyframes fall{to{transform:translate(var(--x),115vh) rotate(720deg)}}
-@keyframes pop{50%{transform:scale(1.4) rotate(14deg)}}
-@keyframes wave{0%,55%,100%{transform:none}25%{transform:translateY(-9px) scale(1.18) rotate(-6deg)}}
-@keyframes shine{to{transform:translateX(120%)}}
-@keyframes shim{from{background-position:120% 0}to{background-position:-120% 0}}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes pulse{0%{box-shadow:0 0 0 2px var(--gold),0 0 0 0 rgba(199,154,59,.7)}70%{box-shadow:0 0 0 2px var(--gold),0 0 0 18px rgba(199,154,59,0)}100%{box-shadow:0 0 0 2px var(--gold),0 0 0 0 rgba(199,154,59,0)}}
-@keyframes wig{25%{transform:rotate(-14deg) scale(1.1)}75%{transform:rotate(14deg) scale(1.1)}}
-@media (min-width:720px){body::before{border-width:8px}section{padding:4rem 1.4rem}.badge{width:210px}.card{padding:3rem 2.4rem}.sticker{width:110px;top:1rem;right:1rem}.g{width:96px;height:96px}.g svg{width:50px}.cta.big{width:auto;padding-inline:3rem}.grid{grid-template-columns:repeat(4,1fr);gap:1.2rem}.ico{width:54px;height:54px}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.swoosh{stroke-dashoffset:0}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Playball&display=swap" rel="stylesheet">
+<script>var h=document.documentElement;h.className+=' js';setTimeout(function(){if(!window.__ok)h.className=h.className.replace(' js','')},2500)</script>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="beans" aria-hidden="true"></div>
-<div id="glow" aria-hidden="true"></div>
 
-<section class="hero">
+<div class="wrap hero">
   <h1 class="sr">Raimen’s Café 79: Bakery, Bistro, Café</h1>
   <div class="badge">
-    <svg class="steam" viewBox="0 0 120 90" aria-hidden="true"><path d="M30 90c-12-16 12-26 0-42s12-26 0-42"/><path d="M60 90c-12-16 12-26 0-42s12-26 0-42"/><path d="M90 90c-12-16 12-26 0-42s12-26 0-42"/></svg>
-    <div data-tilt id="badge">
-      <svg viewBox="0 0 400 400" role="img" aria-label="Café 79 logo">
-        <defs><path id="ring" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/></defs>
-        <circle cx="200" cy="200" r="195" fill="#3a1c11" stroke="#c79a3b" stroke-width="7"/>
-        <circle cx="200" cy="200" r="182" fill="none" stroke="#c79a3b" stroke-width="1.5" opacity=".7"/>
-        <g class="spin"><text font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="25" fill="#fbf0c9"><textPath href="#ring" textLength="1000" lengthAdjust="spacing">Raimen’s ✦ Bakery ✦ Bistro ✦ Café ✦ Raimen’s ✦ Bakery ✦ Bistro ✦ Café ✦ </textPath></text></g>
-        <text x="200" y="232" text-anchor="middle" font-family="Playball,cursive" font-size="104" fill="#fbf0c9">Café 79</text>
-      </svg>
-    </div>
+    <div class="steam" aria-hidden="true"><i></i><i></i><i></i></div>
+    <svg viewBox="0 0 400 400" role="img" aria-label="Café 79 logo">
+      <circle cx="200" cy="200" r="195" fill="#3a1c11" stroke="#c79a3b" stroke-width="7"/>
+      <circle cx="200" cy="200" r="182" fill="none" stroke="#c79a3b" stroke-width="1.5" opacity=".7"/>
+      <text x="200" y="232" text-anchor="middle" font-family="Playball,cursive" font-size="104" fill="#fbf0c9">Café 79</text>
+    </svg>
+    <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
+      <defs><path id="ring" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/></defs>
+      <text font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="25" fill="#fbf0c9"><textPath href="#ring" xlink:href="#ring" textLength="1000" lengthAdjust="spacing">Raimen’s ✦ Bakery ✦ Bistro ✦ Café ✦ Raimen’s ✦ Bakery ✦ Bistro ✦ Café ✦ </textPath></text>
+    </svg>
   </div>
   <p class="sub">Bakery | Bistro | Café</p>
-</section>
+</div>
 
-<section id="review">
+<div class="wrap" id="review">
   <div class="card" id="card">
     <svg class="sticker" viewBox="0 0 120 120" aria-hidden="true">
       <defs><path id="sr" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
       <circle cx="60" cy="60" r="58" fill="#c79a3b" stroke="#3a1c11" stroke-width="3"/>
-      <text font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="15" fill="#3a1c11"><textPath href="#sr" textLength="272" lengthAdjust="spacing">Only 30 seconds ✦ Only 30 seconds ✦</textPath></text>
+      <text font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="15" fill="#3a1c11"><textPath href="#sr" xlink:href="#sr" textLength="272" lengthAdjust="spacing">Only 30 seconds ✦ Only 30 seconds ✦</textPath></text>
       <path transform="translate(36 36) scale(2)" fill="#3a1c11" d="M12 2l2.9 6.3 6.9.7-5.2 4.7 1.5 6.8-6.1-3.5-6.1 3.5 1.5-6.8L2.3 9l6.9-.7z"/>
     </svg>
     <div class="g"><svg viewBox="0 0 24 24" aria-label="Google"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"/></svg></div>
-    <h2 class="script shine">Review us<br>on Google!</h2>
+    <h2 class="script">Review us<br><span>on Google!</span></h2>
     <svg class="swoosh" viewBox="0 0 300 20" aria-hidden="true"><path d="M5 12C60 2 120 18 180 8s90 4 115 2"/></svg>
-    <p class="lead">Loved your visit? Tap a star and tell the world in 30 seconds.</p>
-    <div class="stars" id="stars" role="group" aria-label="Rate your visit"></div>
-    <p id="msg" aria-live="polite">Tap a star to rate your visit.</p>
-    <a class="cta big" data-mag id="main" href="https://search.google.com/local/writereview?placeid=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer">Write your review on Google</a>
+    <p class="lead">Loved your visit? Tell the world in 30 seconds.</p>
+    <a class="cta" href="https://search.google.com/local/writereview?placeid=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer">Write your review on Google</a>
+    <p class="small">Opens Google in a new tab.</p>
   </div>
-</section>
+</div>
 
-<div class="band" aria-hidden="true"><div class="track" id="track"></div></div>
+<div class="band" aria-hidden="true"><div class="track">
+<span>Fresh brews<b>✦</b>Warm bakes<b>✦</b>Cozy bistro<b>✦</b>Sweet moments<b>✦</b>Your review matters<b>✦</b>Fresh brews<b>✦</b>Warm bakes<b>✦</b>Cozy bistro<b>✦</b>Sweet moments<b>✦</b>Your review matters<b>✦</b></span><span>Fresh brews<b>✦</b>Warm bakes<b>✦</b>Cozy bistro<b>✦</b>Sweet moments<b>✦</b>Your review matters<b>✦</b>Fresh brews<b>✦</b>Warm bakes<b>✦</b>Cozy bistro<b>✦</b>Sweet moments<b>✦</b>Your review matters<b>✦</b></span>
+</div></div>
 
-<section id="contact">
-  <div class="reveal">
-    <h2 class="script big">Say hello</h2>
-    <p>Contact us for orders, bookings or a good coffee recommendation.</p>
-    <div class="grid">
-      <a class="tile" data-tilt href="https://www.instagram.com/cafe79_raimens/" target="_blank" rel="noopener noreferrer">
-        <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>
-        <span class="k">Instagram</span><span class="v">@cafe79_raimens</span>
-      </a>
-      <a class="tile" data-tilt href="https://wa.me/919589797029" target="_blank" rel="noopener noreferrer">
-        <svg class="ico" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c.3 2.7 3.3 5.7 6 6l1.4-1.4-2.2-1.2-1 .8c-.8-.3-2-1.4-2.3-2.3l.8-1-1.2-2.2z"/></svg>
-        <span class="k">WhatsApp</span><span class="v">95897 97029</span>
-      </a>
-      <a class="tile" data-tilt href="tel:+919589797029">
-        <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-        <span class="k">Call us</span><span class="v">Tap to ring</span>
-      </a>
-      <a class="tile" data-tilt href="https://www.google.com/maps/search/?api=1&query=Cafe%2079&query_place_id=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer">
-        <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        <span class="k">Visit us</span><span class="v">Khajri Chowk, Chhindwara</span>
-      </a>
-    </div>
+<div class="wrap rv" id="contact">
+  <h2 class="script big">Say hello</h2>
+  <p>Contact us for orders, bookings or a good coffee recommendation.</p>
+  <div class="grid">
+    <a class="tile" href="https://www.instagram.com/cafe79_raimens/" target="_blank" rel="noopener noreferrer">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>
+      <span class="k">Instagram</span><span class="v">@cafe79_raimens</span>
+    </a>
+    <a class="tile" href="https://wa.me/919589797029" target="_blank" rel="noopener noreferrer">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8.5c.3 2.7 3.3 5.7 6 6l1.4-1.4-2.2-1.2-1 .8c-.8-.3-2-1.4-2.3-2.3l.8-1-1.2-2.2z"/></svg>
+      <span class="k">WhatsApp</span><span class="v">95897 97029</span>
+    </a>
+    <a class="tile" href="tel:+919589797029">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      <span class="k">Call us</span><span class="v">Tap to ring</span>
+    </a>
+    <a class="tile" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe%2079&amp;query_place_id=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <span class="k">Visit us</span><span class="v">Khajri Chowk, Chhindwara</span>
+    </a>
   </div>
-</section>
+</div>
 
 <footer>Brewed with love at Raimen’s Café 79, Khajri Chowk, Chhindwara.<br>No sign-ups and no tracking.</footer>
 <a class="dock" id="dock" href="https://search.google.com/local/writereview?placeid=ChIJY7S9tsJn1TsR0dYd-I210-0" target="_blank" rel="noopener noreferrer"><b>★</b> Review us on Google</a>
 
-<script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const mid=el=>{const r=el.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]};
-
-/* ribbon */
-const s=['Fresh brews','Warm bakes','Cozy bistro','Sweet moments','Your review matters'].map(x=>x+'<b>✦</b>').join('').repeat(3);
-$('#track').innerHTML='<span>'+s+'</span><span>'+s+'</span>';
-
-/* particles */
-const fx=(x,y,ch,r,size)=>{const e=document.createElement('span');e.className='fx';e.textContent=ch;e.style.cssText=`left:${x}px;top:${y}px;font-size:${size}px`;document.body.append(e);const a=Math.random()*6.28,d=r*(.5+Math.random());e.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d+r*.6}px)) rotate(${Math.random()*540}deg) scale(.3)`,opacity:0}],{duration:900+Math.random()*500,easing:'cubic-bezier(.2,.8,.3,1)'}).onfinish=()=>e.remove()};
-const burst=(x,y,n)=>{if(calm)return;for(let i=0;i<n;i++)fx(x,y,['★','✦','☕','❖'][i%4],130,14+Math.random()*14)};
-
-/* falling beans */
-if(!calm)for(let i=0;i<(innerWidth<600?9:16);i++){const b=document.createElement('i');b.style.cssText=`left:${Math.random()*100}%;--s:${10+Math.random()*16}px;--d:${12+Math.random()*14}s;--dl:-${Math.random()*20}s;--x:${(Math.random()-.5)*160}px`;$('#beans').append(b)}
-
-/* mouse-only effects */
-const glow=$('#glow');let last=0;
-addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||calm)return;glow.style.opacity=1;glow.style.transform=`translate(${e.clientX-150}px,${e.clientY-150}px)`;const n=performance.now();if(n-last>70){last=n;fx(e.clientX,e.clientY,'✦',34,9+Math.random()*9)}});
-$$('[data-tilt]').forEach(el=>{el.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||calm)return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;el.style.transform=`perspective(700px) rotateX(${(.5-y)*14}deg) rotateY(${(x-.5)*14}deg)`;el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%')});el.addEventListener('pointerleave',()=>el.style.transform='')});
-$$('[data-mag]').forEach(el=>{el.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||calm)return;const r=el.getBoundingClientRect();el.style.translate=`${(e.clientX-r.left-r.width/2)*.15}px ${(e.clientY-r.top-r.height/2)*.3}px`});el.addEventListener('pointerleave',()=>el.style.translate='')});
-$('#badge').onclick=e=>burst(e.clientX,e.clientY,30);
-
-/* star rating */
-const SP='M12 2l2.9 6.3 6.9.7-5.2 4.7 1.5 6.8-6.1-3.5-6.1 3.5 1.5-6.8L2.3 9l6.9-.7z';
-$('#stars').innerHTML=[1,2,3,4,5].map(n=>`<button class="star" aria-label="${n} star${n>1?'s':''}"><svg viewBox="0 0 24 24"><path d="${SP}"/></svg></button>`).join('');
-const stars=$$('.star'),msg=$('#msg');let rate=0;
-const paint=n=>{$('#stars').classList.add('touched');stars.forEach((st,i)=>st.classList.toggle('on',i<n))};
-const words=['','We’re sorry. Tell us what went wrong and we’ll make it right.','Thanks for being honest. Help us brew better!','Good to know! Tell us how we can shine brighter.','Lovely! Tell Google what you enjoyed most.','You’re a legend! Share the love on Google ☕'];
-stars.forEach((st,i)=>{st.style.setProperty('--i',i);st.onmouseenter=()=>paint(i+1);st.onfocus=()=>paint(i+1);st.onblur=()=>paint(rate);st.onclick=()=>{rate=i+1;paint(rate);msg.textContent=words[rate];$('#card').classList.add('ready');const[x,y]=mid(st);burst(x,y,10+rate*5)}});
-$('#stars').onmouseleave=()=>paint(rate);
-
-/* sticky review button once the card scrolls away */
-if('IntersectionObserver' in window){new IntersectionObserver(([e])=>$('#dock').classList.toggle('show',!e.isIntersecting&&e.boundingClientRect.top<0)).observe($('#card'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('.reveal').forEach(el=>io.observe(el))}else{$$('.reveal').forEach(el=>el.classList.add('in'))}
-
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>

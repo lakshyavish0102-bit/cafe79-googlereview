@@ -1,0 +1,81 @@
+/* Café 79 – plain CSS, no variables, light on old phones */
+*,*:before,*:after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:hidden}
+body{background:#fbf0c9;background-image:radial-gradient(circle at 90% 0,rgba(199,154,59,.25),rgba(199,154,59,0) 60%);color:#3a1c11;font:600 18px/1.5 "Cormorant Garamond",Georgia,serif;padding-top:env(safe-area-inset-top,0)}
+body:before{content:"";position:fixed;top:0;right:0;bottom:0;left:0;border:6px solid #3a1c11;box-shadow:inset 0 0 0 2px #c79a3b;pointer-events:none;z-index:50}
+.script{font-family:Playball,"Brush Script MT",cursive;font-weight:400;line-height:1.15}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{position:relative;max-width:980px;margin:0 auto;padding:2rem 1rem;text-align:center}
+.hero{padding-bottom:0}
+
+/* logo */
+.badge{position:relative;width:170px;height:170px;margin:2.6rem auto 0;animation:drop 1s ease-out both}
+.badge svg{position:absolute;top:0;left:0;width:100%;height:100%}
+.badge .ring{animation:spin 26s linear infinite}
+.steam{position:absolute;left:50%;bottom:97%;width:56px;height:46px;margin-left:-28px}
+.steam i{position:absolute;bottom:0;width:5px;height:36px;border-radius:5px;background:linear-gradient(to top,#c79a3b,rgba(199,154,59,0));opacity:0;animation:puff 3s ease-in-out infinite}
+.steam i:nth-child(1){left:6px}.steam i:nth-child(2){left:25px;animation-delay:1s}.steam i:nth-child(3){left:44px;animation-delay:2s}
+.sub{margin-top:.8rem;color:#6f503c;letter-spacing:.1em}
+
+/* review card */
+#review{padding-top:1.4rem}
+.card{position:relative;max-width:520px;margin:0 auto;padding:2.2rem 1.1rem 1.5rem;border-radius:28px;background:#fff7d9;border:3px solid #c79a3b;box-shadow:0 0 0 4px #3a1c11,0 12px 22px -12px rgba(58,28,17,.6);animation:rise .8s .4s both}
+.sticker{position:absolute;top:8px;right:8px;width:62px;height:62px;animation:spin 14s linear infinite}
+.g{position:relative;display:flex;align-items:center;justify-content:center;width:70px;height:70px;margin:0 auto 1.1rem;border-radius:50%;border:3px solid #c79a3b;background:#fff}
+.g:before{content:"";position:absolute;top:-9px;right:-9px;bottom:-9px;left:-9px;border-radius:50%;border:2px dashed #c79a3b;animation:spin 18s linear infinite}
+.g svg{width:36px;height:36px}
+.card h2{font-size:2.6rem;color:#3a1c11;padding-bottom:.08em}
+.card h2 span{color:#9a6f12}
+.swoosh{display:block;width:70%;max-width:240px;margin:0 auto;fill:none;stroke:#c79a3b;stroke-width:4;stroke-linecap:round}
+.lead{max-width:30ch;margin:.7rem auto 0;font-size:1.2rem}
+.cta{position:relative;display:block;width:100%;max-width:360px;margin:1.2rem auto 0;padding:1rem 1.2rem;border-radius:99px;background:#3a1c11;color:#fbf0c9;text-align:center;text-decoration:none;font:700 1.2rem "Cormorant Garamond",Georgia,serif;box-shadow:0 0 0 2px #c79a3b}
+.cta:after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:99px;border:2px solid #c79a3b;pointer-events:none;animation:ping 2.2s ease-out infinite}
+.cta:active{background:#5a2d19}
+.small{margin-top:.6rem;font-size:.95rem;color:#6f503c}
+.dock{position:fixed;left:50%;bottom:20px;z-index:40;padding:.8rem 1.4rem;border-radius:99px;background:#3a1c11;color:#fbf0c9;text-decoration:none;font:700 1.1rem "Cormorant Garamond",Georgia,serif;white-space:nowrap;box-shadow:0 0 0 2px #c79a3b;-webkit-transform:translate(-50%,200%);transform:translate(-50%,200%);transition:transform .4s ease-out}
+.dock.show{-webkit-transform:translate(-50%,0);transform:translate(-50%,0)}
+.dock b{color:#e0b45a}
+
+/* ribbon */
+.band{position:relative;margin:1.4rem -3rem;padding:.6rem 0;background:#3a1c11;color:#fbf0c9;border-top:2px solid #c79a3b;border-bottom:2px solid #c79a3b;overflow:hidden;white-space:nowrap;font:italic 600 1.35rem "Cormorant Garamond",Georgia,serif;-webkit-transform:rotate(-2deg);transform:rotate(-2deg)}
+.track{display:inline-block;animation:marq 32s linear infinite}
+.track span{display:inline-block}
+.track b{color:#c79a3b;font-weight:400;margin:0 1.1rem}
+
+/* contact */
+.big{font-size:2.5rem}
+.grid{display:flex;flex-wrap:wrap;margin:1.2rem -.4rem 0}
+.tile{display:block;width:calc(50% - .8rem);margin:.4rem;padding:1.2rem .5rem;border-radius:22px;background:#fff7d9;border:1.5px solid #c79a3b;color:#3a1c11;text-decoration:none;transition:transform .2s}
+.tile:active{background:#ffefb0}
+.ico{display:block;width:44px;height:44px;margin:0 auto .3rem;fill:none;stroke:#3a1c11;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.k{display:block;color:#6f503c;font-size:1rem}
+.v{display:block;font-size:1.15rem;font-weight:700;line-height:1.25;word-wrap:break-word}
+.cta:focus,.tile:focus,.dock:focus{outline:3px solid #c79a3b;outline-offset:3px}
+footer{padding:1.5rem 1.2rem 5.5rem;text-align:center;color:#6f503c}
+
+/* scroll reveal (only when JS runs) */
+.js .rv{opacity:0;-webkit-transform:translateY(24px);transform:translateY(24px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;-webkit-transform:none;transform:none}
+
+@keyframes spin{to{-webkit-transform:rotate(360deg);transform:rotate(360deg)}}
+@keyframes drop{from{opacity:0;-webkit-transform:translateY(-60px);transform:translateY(-60px)}to{opacity:1;-webkit-transform:none;transform:none}}
+@keyframes rise{from{opacity:0;-webkit-transform:translateY(24px);transform:translateY(24px)}to{opacity:1;-webkit-transform:none;transform:none}}
+@keyframes puff{0%{opacity:0;-webkit-transform:translateY(10px);transform:translateY(10px)}40%{opacity:.8}100%{opacity:0;-webkit-transform:translateY(-18px);transform:translateY(-18px)}}
+@keyframes marq{to{-webkit-transform:translateX(-50%);transform:translateX(-50%)}}
+@keyframes ping{0%{opacity:.9;-webkit-transform:scale(1);transform:scale(1)}100%{opacity:0;-webkit-transform:scale(1.1,1.5);transform:scale(1.1,1.5)}}
+
+@media (hover:hover){.tile:hover{-webkit-transform:translateY(-4px);transform:translateY(-4px)}}
+@media (min-width:720px){body:before{border-width:8px}.wrap{padding:3.5rem 1.4rem}.badge{width:200px;height:200px}.card{padding:2.8rem 2.4rem 2rem}.card h2{font-size:3.6rem}.sticker{width:96px;height:96px;top:14px;right:14px}.g{width:84px;height:84px}.g svg{width:44px;height:44px}.big{font-size:3.4rem}.tile{width:calc(25% - .8rem)}}
+@media (prefers-color-scheme:dark){
+body{background-color:#1c0d07;background-image:radial-gradient(circle at 90% 0,rgba(224,180,90,.2),rgba(224,180,90,0) 60%);color:#fbf0c9}
+.card,.tile{background:#2a150c}
+.card h2{color:#fbf0c9}.card h2 span{color:#f6d684}
+.tile{color:#fbf0c9}.ico{stroke:#fbf0c9}
+.sub,.small,.k,footer{color:#cdb48d}
+}
+
+/* lite mode: JS adds .lite on slow phones or when reduced motion is on */
+html.lite *,html.lite *:before,html.lite *:after{animation:none!important;transition:none!important}
+html.lite .rv{opacity:1;-webkit-transform:none;transform:none}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;-webkit-transform:none;transform:none}}
